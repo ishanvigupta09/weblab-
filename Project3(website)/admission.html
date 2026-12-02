@@ -5,56 +5,75 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
 <nav>
 <h2>GCET Jammu</h2>
 <div>
-<a href="index.html">Home</a>
+<a href="index3.html">Home</a>
 <a href="faculty.html">Faculty</a>
 <a href="students.html">Students</a>
 <a href="gallery.html">Photo Gallery</a>
 <a href="admission.html">Admission</a>
 </div>
 </nav>
+
 <section class="page">
+
 <h1>Student Admission Form</h1>
-<form onsubmit="alert('Admission form submitted successfully!'); return false;">
+
+<form id="admissionForm">
+
 <label>Name</label>
-<input type="text" name="name">
+<input type="text" id="studentName" name="name" required>
+
 <label>Email</label>
-<input type="email" name="email">
+<input type="email" id="email" name="email" required>
+
 <label>Date of Birth</label>
-<input type="date" name="dob">
+<input type="date" id="dob" name="dob" required>
+
 <label>Mobile Number</label>
-<input type="tel" name="mobile">
+<input type="tel" id="phone" name="mobile" required>
+
 <label>Gender</label>
 <div class="inline">
-<label><input type="radio" name="gender"> Male</label>
-<label><input type="radio" name="gender"> Female</label>
+<label><input type="radio" name="gender" value="Male" required> Male</label>
+<label><input type="radio" name="gender" value="Female"> Female</label>
 </div>
+
 <label>Course</label>
-<select name="course">
+<select name="course" id="course" required>
+<option value="">Select Course</option>
 <option>B.Tech Computer Science</option>
 <option>B.Tech Electronics</option>
 <option>B.Tech Civil</option>
 <option>B.Tech Mechanical</option>
 <option>B.Tech Electrical</option>
 </select>
+
 <label>Hobbies</label>
 <div class="inline">
-<label><input type="checkbox"> Reading</label>
-<label><input type="checkbox"> Sports</label>
-<label><input type="checkbox"> Music</label>
+<label><input type="checkbox" name="hobbies" value="Reading"> Reading</label>
+<label><input type="checkbox" name="hobbies" value="Sports"> Sports</label>
+<label><input type="checkbox" name="hobbies" value="Music"> Music</label>
 </div>
+
 <label>Address</label>
-<textarea rows="5"></textarea>
+<textarea rows="5" id="address" required></textarea>
+
 <div class="form-buttons">
 <input class="button" type="submit" value="Submit">
 <input class="button" type="reset" value="Reset">
 </div>
+
 </form>
 </section>
+
 <footer>
 <p>GCET Jammu | Student Admission</p>
 </footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>

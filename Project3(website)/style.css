@@ -1,744 +1,1024 @@
 /* ===== BASIC SETTINGS ===== */
-*{
-box-sizing:border-box;
-margin:0;
-padding:0;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-body{
-font-family:Arial,sans-serif;
-background:#fff4e6;
-color:#333;
-line-height:1.6;
+body {
+    font-family: Arial, sans-serif;
+    background: #fff4e6;
+    color: #333;
+    line-height: 1.6;
 }
+
 
 /* ===== COLLEGE HEADER ===== */
-/* Top section with college logo and name */
-.college-header{
-background:#C19A6B;
-display:flex;
-align-items:center;
-justify-content:center;
-gap:20px;
-padding:15px;
-text-align:center;              
+
+.college-header {
+    background: #C19A6B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    text-align: center;
 }
 
-/* College logo */
-.college-header img{
-width:200px;
-height:200px;
-object-fit:cover;
-border-radius:50%;
+.college-header img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
 }
 
-/* College name */
-.college-header h1{
-font-size:30px;
-color:#8b1e2d;
-margin:0;
-max-width:650px;
+.college-header h1 {
+    font-size: 30px;
+    color: #8b1e2d;
+    margin: 0;
+    max-width: 650px;
 }
 
-/* Autonomous College text */
-.college-header p{
-font-size:18px;
-margin:3px 0 0;
-font-weight:bold;
+.college-header p {
+    font-size: 18px;
+    margin: 3px 0 0;
+    font-weight: bold;
 }
+
 
 /* ===== NAVIGATION BAR ===== */
-nav{
-background:#7b4b3a;
-color:white;
-padding:12px 25px;
-display:flex;
-align-items:center;
-gap:20px;
+
+nav {
+    background: #7b4b3a;
+    color: white;
+    padding: 12px 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
 
-/* Left side of navbar */
-.nav-left{
-display:flex;
-align-items:center;
-gap:8px;
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
-/* Small navbar logo */
-.nav-left img{
-width:35px;
-height:35px;
-object-fit:contain;
+.nav-left img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
 }
 
-/* GCET Jammu text */
-.nav-left span{
-font-weight:bold;
+.nav-left span {
+    font-weight: bold;
 }
 
-/* Navigation links */
-.nav-links{
-display:flex;
-align-items:center;
-gap:5px;
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 5px;
 }
 
-/* All navbar links */
-nav a{
-color:white;
-text-decoration:none;
-font-weight:bold;
-padding:8px 10px;
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 10px;
 }
 
-/* Navbar link hover */
-nav a:hover{
-color:#ffd6d6;
+nav a:hover {
+    color: #ffd6d6;
 }
+
 
 /* ===== STUDENT LOGIN BUTTON ===== */
-.login-button{
-background:#7b4b3a;
-border:1px solid white;
-border-radius:5px;
-color:white;
-padding:8px 15px;
-text-decoration:none;
-margin-left:auto;
+
+.login-button {
+    background: #7b4b3a;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    margin-left: auto;
 }
 
-/* Login button hover */
-.login-button:hover{
-background:white;
-color:#8b1e2d;
+.login-button:hover {
+    background: white;
+    color: #8b1e2d;
 }
+
 
 /* ===== HERO SECTION ===== */
-/* Main welcome section of homepage */
-.hero{
-min-height:430px;
-padding:60px 8%;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:40px;
-background:#ffe8d6;
+
+.hero {
+    min-height: 430px;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: #ffe8d6;
 }
 
-/* Hero content width */
-.hero div{
-max-width:600px;
+.hero div {
+    max-width: 600px;
 }
 
-/* Hero heading */
-.hero h1{
-font-size:40px;
-color:#7b4b3a;
-margin-bottom:15px;
+.hero h1 {
+    font-size: 40px;
+    color: #7b4b3a;
+    margin-bottom: 15px;
 }
 
-/* Hero paragraph */
-.hero p{
-font-size:22px;
-margin-bottom:25px;
+.hero p {
+    font-size: 22px;
+    margin-bottom: 25px;
 }
 
-/* Image inside hero section */
-.hero img{
-width:380px;
-max-width:100%;
-border:6px solid white;
-border-radius:18px;
-box-shadow:0 8px 25px #c9b5a5;
+.hero img {
+    width: 380px;
+    max-width: 100%;
+    border: 6px solid white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #c9b5a5;
 }
+
 
 /* ===== GENERAL BUTTON ===== */
-.button{
-display:inline-block;
-background:#7b4b3a;
-color:white;
-padding:12px 24px;
-border-radius:6px;
-text-decoration:none;
+
+.button {
+    display: inline-block;
+    background: #7b4b3a;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
 }
 
-/* Button hover */
-.button:hover{
-background:#5e382c;
+.button:hover {
+    background: #5e382c;
 }
+
 
 /* ===== ABOUT / WELCOME / GENERAL PAGE ===== */
-.about,.welcome,.page{
-width:86%;
-max-width:1100px;
-margin:40px auto;
-padding:35px;
-background:#fffdf9;
-border:1px solid #ead8c8;
-border-radius:12px;
-box-shadow:0 4px 15px #e0d0c0;
+
+.about,
+.welcome,
+.page {
+    width: 86%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #fffdf9;
+    border: 1px solid #ead8c8;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #e0d0c0;
 }
 
-/* Section headings */
-.about h2,.welcome h2,.page h1{
-color:#6b2737;
-margin-bottom:15px;
-text-align:center;
+.about h2,
+.welcome h2,
+.page h1 {
+    color: #6b2737;
+    margin-bottom: 15px;
+    text-align: center;
 }
 
-/* Section paragraphs */
-.about p,.welcome p{
-color:#6b2737;
+.about p,
+.welcome p {
+    color: #6b2737;
 }
+
 
 /* ===== FACULTY SECTION ===== */
-.faculty-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:25px;
+
+.faculty-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
-/* Faculty card */
-.card{
-padding:20px;
-background:#fff8f0;
-border:1px solid #ead8c8;
-border-radius:12px;
-text-align:center;
+.card {
+    padding: 20px;
+    background: #fff8f0;
+    border: 1px solid #ead8c8;
+    border-radius: 12px;
+    text-align: center;
 }
 
-/* Faculty card hover */
-.card:hover{
-transform:translateY(-5px);
-box-shadow:0 8px 20px #d8c5b5;
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #d8c5b5;
 }
 
-/* Faculty image */
-.card img{
-width:120px;
-height:120px;
-border-radius:50%;
-margin-bottom:12px;
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 12px;
 }
+
 
 /* ===== PHOTO GALLERY ===== */
-.gallery{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px;
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
-/* Gallery images */
-.gallery img{
-width:100%;
-height:220px;
-object-fit:cover;
-border-radius:10px;
-border:4px solid #7b4b3a;
-box-shadow:0 4px 12px #cfc0b5;
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 4px solid #7b4b3a;
+    box-shadow: 0 4px 12px #cfc0b5;
 }
 
-/* Gallery image hover */
-.gallery img:hover{
-transform:scale(1.03);
+.gallery img:hover {
+    transform: scale(1.03);
 }
+
 
 /* ===== GENERAL TABLE ===== */
-table{
-width:100%;
-border-collapse:collapse;
+
+table {
+    width: 100%;
+    border-collapse: collapse;
 }
 
-/* Table cells */
-th,td{
-border:1px solid #c9b5a5;
-padding:14px;
-text-align:center;
+th,
+td {
+    border: 1px solid #c9b5a5;
+    padding: 14px;
+    text-align: center;
 }
 
-/* Table heading */
-th{
-background:#7b4b3a;
-color:white;
+th {
+    background: #7b4b3a;
+    color: white;
 }
 
-/* Alternate table rows */
-tr:nth-child(even){
-background:#fff8f0;
+tr:nth-child(even) {
+    background: #fff8f0;
 }
+
 
 /* ===== ADMISSION FORM ===== */
-form{
-max-width:700px;
-margin:auto;
+
+form {
+    max-width: 700px;
+    margin: auto;
 }
 
-/* Form labels */
-form label{
-display:block;
-font-weight:bold;
-margin-top:15px;
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
 }
 
-/* Text fields, email, date, mobile, select and textarea */
 input[type=text],
 input[type=email],
 input[type=date],
 input[type=tel],
 select,
-textarea{
-width:100%;
-padding:12px;
-border:1px solid #c9b5a5;
-border-radius:6px;
-font-size:16px;
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c9b5a5;
+    border-radius: 6px;
+    font-size: 16px;
 }
 
-/* Radio buttons and checkboxes */
-.inline{
-display:flex;
-gap:20px;
-flex-wrap:wrap;
+.inline {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
-.inline label{
-font-weight:normal;
+.inline label {
+    font-weight: normal;
 }
 
-/* Submit and reset buttons */
-.form-buttons{
-margin-top:25px;
-display:flex;
-gap:15px;
+.form-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
 }
+
 
 /* ===== FOOTER ===== */
-footer{
-background:#7b4b3a;
-color:white;
-text-align:center;
-padding:25px;
-margin-top:50px;
+
+footer {
+    background: #7b4b3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
 }
+
 
 /* ===== LOGIN PAGE ===== */
-.login-page{
-min-height:600px;
-display:flex;
-justify-content:center;
-align-items:center;
-background:#f4dddd;
-padding:40px;
+
+.login-page {
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4dddd;
+    padding: 40px;
 }
 
-/* Login box */
-.login-box{
-width:400px;
-background:white;
-padding:40px;
-border-radius:12px;
-box-shadow:0 8px 25px #cdb8b8;
+.login-box {
+    width: 400px;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px #cdb8b8;
 }
 
-/* Login heading */
-.login-box h1{
-text-align:center;
-color:#8b1e2d;
-margin-bottom:8px;
+.login-box h1 {
+    text-align: center;
+    color: #8b1e2d;
+    margin-bottom: 8px;
 }
 
-/* Login paragraph */
-.login-box p{
-text-align:center;
-margin-bottom:25px;
+.login-box p {
+    text-align: center;
+    margin-bottom: 25px;
 }
 
-/* Login labels */
-.login-box label{
-display:block;
-font-weight:bold;
-margin:15px 0 5px;
+.login-box label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 5px;
 }
 
-/* Username and password fields */
 .login-box input[type=text],
-.login-box input[type=password]{
-width:100%;
-padding:12px;
-border:1px solid #ccc;
-border-radius:5px;
-font-size:15px;
+.login-box input[type=password] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
 }
 
-/* Remember me */
-.remember{
-display:flex;
-align-items:center;
-gap:8px;
-margin:15px 0;
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 15px 0;
 }
 
-.remember label{
-margin:0;
-font-weight:normal;
+.remember label {
+    margin: 0;
+    font-weight: normal;
 }
 
-/* Login button inside login box */
-.login-box .login-button{
-width:100%;
-padding:12px;
-border:none;
-border-radius:5px;
-background:#8b1e2d;
-color:white;
-font-size:16px;
-cursor:pointer;
-margin:0;
+.login-box .login-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #8b1e2d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 0;
 }
 
-/* Login button hover */
-.login-box .login-button:hover{
-background:#651520;
+.login-box .login-button:hover {
+    background: #651520;
 }
 
-/* Forgot password */
-.forgot{
-color:#8b1e2d;
-font-size:14px;
+.forgot {
+    color: #8b1e2d;
+    font-size: 14px;
 }
+
 
 /* ===== OLD STUDENT DASHBOARD ===== */
-.dashboard{
-width:90%;
-max-width:1100px;
-margin:40px auto;
+
+.dashboard {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
 }
 
-/* Dashboard heading */
-.dashboard h1{
-color:#8b1e2d;
-margin-bottom:5px;
+.dashboard h1 {
+    color: #8b1e2d;
+    margin-bottom: 5px;
 }
 
-/* Dashboard cards layout */
-.dashboard-cards{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:25px;
-margin-top:30px;
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
 }
 
-/* Individual dashboard card */
-.dashboard-card{
-background:white;
-padding:30px;
-text-align:center;
-border-radius:10px;
-box-shadow:0 4px 15px #ddd;
-border-top:5px solid #8b1e2d;
+.dashboard-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #ddd;
+    border-top: 5px solid #8b1e2d;
 }
 
-/* Dashboard card heading */
-.dashboard-card h2{
-color:#8b1e2d;
-margin-bottom:10px;
+.dashboard-card h2 {
+    color: #8b1e2d;
+    margin-bottom: 10px;
 }
 
-/* Dashboard card link */
-.dashboard-card a{
-display:inline-block;
-margin-top:15px;
-background:#8b1e2d;
-color:white;
-padding:8px 20px;
-text-decoration:none;
-border-radius:5px;
+.dashboard-card a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #8b1e2d;
+    color: white;
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 5px;
 }
 
-/* Dashboard card link hover */
-.dashboard-card a:hover{
-background:#651520;
+.dashboard-card a:hover {
+    background: #651520;
 }
+
 
 /* ===== PORTAL SECTION ===== */
-.portal-section{
-background:white;
-padding:30px;
-margin-top:35px;
-border-radius:10px;
-box-shadow:0 4px 15px #ddd;
+
+.portal-section {
+    background: white;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #ddd;
 }
 
-/* Portal headings */
 .portal-section h1,
-.portal-section h2{
-color:#8b1e2d;
-margin-bottom:20px;
+.portal-section h2 {
+    color: #8b1e2d;
+    margin-bottom: 20px;
 }
 
-/* Portal table */
-.portal-section table{
-width:100%;
-border-collapse:collapse;
-margin-top:20px;
+.portal-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
 }
 
-/* Portal table cells */
 .portal-section th,
-.portal-section td{
-border:1px solid #ddd;
-padding:12px;
-text-align:left;
+.portal-section td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
 }
 
-/* Portal table heading */
-.portal-section th{
-width:30%;
-background:#f4dddd;
-color:#8b1e2d;
+.portal-section th {
+    width: 30%;
+    background: #f4dddd;
+    color: #8b1e2d;
 }
+
 
 /* ===== PROFILE PAGE ===== */
-.profile-page{
-max-width:1100px;
-margin:40px auto;
+
+.profile-page {
+    max-width: 1100px;
+    margin: 40px auto;
 }
 
-/* Profile heading */
-.profile-page h1{
-text-align:center;
-color:#8b1e2d;
-margin-bottom:30px;
+.profile-page h1 {
+    text-align: center;
+    color: #8b1e2d;
+    margin-bottom: 30px;
 }
 
-/* Profile box */
-.profile-box{
-background:white;
-padding:40px;
-border-radius:10px;
-box-shadow:0 4px 15px #ddd;
-display:flex;
-align-items:center;
-gap:40px;
+.profile-box {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #ddd;
+    display: flex;
+    align-items: center;
+    gap: 40px;
 }
 
-/* Profile image */
-.profile-box img{
-width:160px;
-height:160px;
-border-radius:50%;
-object-fit:cover;
+.profile-box img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
-/* Profile name */
-.profile-box h2{
-color:#8b1e2d;
-margin-bottom:15px;
+.profile-box h2 {
+    color: #8b1e2d;
+    margin-bottom: 15px;
 }
 
-/* Profile information */
-.profile-box p{
-margin:8px 0;
+.profile-box p {
+    margin: 8px 0;
 }
+
 
 /* ===== RESULT SUMMARY ===== */
-.result-summary{
-margin-top:30px;
-padding:25px;
-background:#f4dddd;
-border-radius:8px;
-text-align:center;
+
+.result-summary {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f4dddd;
+    border-radius: 8px;
+    text-align: center;
 }
 
-/* Result heading */
-.result-summary h2{
-color:#8b1e2d;
-margin-bottom:10px;
+.result-summary h2 {
+    color: #8b1e2d;
+    margin-bottom: 10px;
 }
 
-/* Result paragraph */
-.result-summary p{
-margin:5px;
+.result-summary p {
+    margin: 5px;
 }
+
 
 /* ===== STUDENT PORTAL DASHBOARD ===== */
 
-.portal-layout{
-display:flex;
-min-height:600px;
-background:#fff4e6;
+.portal-layout {
+    display: flex;
+    min-height: 600px;
+    background: #fff4e6;
 }
 
-.sidebar{
-width:230px;
-background:#7b4b3a;
-padding:25px 15px;
-color:white;
+.sidebar {
+    width: 230px;
+    background: #7b4b3a;
+    padding: 25px 15px;
+    color: white;
 }
 
-.sidebar h2{
-text-align:center;
+.sidebar h2 {
+    text-align: center;
 }
 
-.sidebar p{
-text-align:center;
-margin-bottom:25px;
+.sidebar p {
+    text-align: center;
+    margin-bottom: 25px;
 }
 
-.sidebar a{
-display:block;
-color:white;
-text-decoration:none;
-padding:12px;
-margin:5px 0;
-border-radius:5px;
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 5px 0;
+    border-radius: 5px;
 }
 
-.sidebar a:hover{
-background:#6b3f31;
+.sidebar a:hover {
+    background: #6b3f31;
 }
 
-.portal-main{
-flex:1;
-padding:35px;
+.portal-main {
+    flex: 1;
+    padding: 35px;
 }
 
-.portal-header{
-margin-bottom:30px;
+.portal-header {
+    margin-bottom: 30px;
 }
 
-.portal-header h1{
-color:#7b4b3a;
+.portal-header h1 {
+    color: #7b4b3a;
 }
 
-.portal-cards{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:20px;
+.portal-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
 }
 
-.portal-card{
-background:white;
-padding:25px;
-text-align:center;
-border-radius:10px;
-box-shadow:0 4px 15px #ddd;
-border-top:5px solid #7b4b3a;
+.portal-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px #ddd;
+    border-top: 5px solid #7b4b3a;
 }
 
-.portal-card h2{
-color:#7b4b3a;
+.portal-card h2 {
+    color: #7b4b3a;
 }
 
-.portal-card a{
-display:inline-block;
-margin-top:15px;
-background:#7b4b3a;
-color:white;
-padding:8px 20px;
-text-decoration:none;
-border-radius:5px;
+.portal-card a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #7b4b3a;
+    color: white;
+    padding: 8px 20px;
+    text-decoration: none;
+    border-radius: 5px;
 }
 
-.portal-card a:hover{
-background:#5e382c;
+.portal-card a:hover {
+    background: #5e382c;
 }
 
-.portal-content{
-display:grid;
-grid-template-columns:2fr 1fr;
-gap:25px;
+.portal-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
 }
 
-.portal-content .portal-section{
-margin-top:30px;
+.portal-content .portal-section {
+    margin-top: 30px;
 }
 
-.portal-content ul{
-padding-left:20px;
+.portal-content ul {
+    padding-left: 20px;
 }
 
-.portal-content li{
-padding:10px 0;
-border-bottom:1px solid #ddd;
+.portal-content li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
 }
+
 
 /* ===== MOBILE / RESPONSIVE DESIGN ===== */
-/* These styles apply when screen width is 768px or smaller */
 
-@media(max-width:768px){
+@media (max-width: 768px) {
 
-/* Mobile navbar */
-nav{
-flex-direction:column;
-gap:10px;
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        margin-left: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .login-button {
+        margin-left: 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .faculty-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .welcome,
+    .page {
+        width: 92%;
+        padding: 22px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portal-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .portal-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .portal-content {
+        grid-template-columns: 1fr;
+    }
+
 }
 
-/* Mobile navigation links */
-.nav-links{
-margin-left:0;
-flex-wrap:wrap;
-justify-content:center;
+
+/* ===== DARK MODE ===== */
+
+/* Main background and text */
+
+body.dark-mode {
+    background: #121212;
+    color: white;
 }
 
-/* Mobile login button */
-.login-button{
-margin-left:0;
+/* Header, navigation and footer */
+
+.dark-mode .college-header,
+.dark-mode nav,
+.dark-mode footer,
+.dark-mode .sidebar {
+    background: #1e1e1e;
+    color: white;
 }
 
-/* Mobile hero */
-.hero{
-flex-direction:column;
-text-align:center;
+/* Main sections */
+
+.dark-mode .hero,
+.dark-mode .login-page,
+.dark-mode .portal-layout {
+    background: #181818;
+    color: white;
 }
 
-/* Smaller hero heading */
-.hero h1{
-font-size:30px;
+/* Cards and content boxes */
+
+.dark-mode .about,
+.dark-mode .welcome,
+.dark-mode .page,
+.dark-mode .card,
+.dark-mode .dashboard-card,
+.dark-mode .portal-card,
+.dark-mode .portal-section,
+.dark-mode .profile-box,
+.dark-mode .login-box {
+    background: #252525;
+    color: white;
+    border-color: #444;
 }
 
-/* Faculty cards become one column */
-.faculty-grid{
-grid-template-columns:1fr;
+/* Headings and paragraphs */
+
+.dark-mode .college-header h1,
+.dark-mode .hero h1,
+.dark-mode .about h2,
+.dark-mode .welcome h2,
+.dark-mode .page h1,
+.dark-mode .about p,
+.dark-mode .welcome p,
+.dark-mode .dashboard h1,
+.dark-mode .dashboard-card h2,
+.dark-mode .portal-section h1,
+.dark-mode .portal-section h2,
+.dark-mode .profile-page h1,
+.dark-mode .profile-box h2,
+.dark-mode .portal-header h1,
+.dark-mode .portal-card h2,
+.dark-mode .login-box h1,
+.dark-mode .login-box p,
+.dark-mode .portal-section td,
+.dark-mode .portal-content li {
+    color: white;
 }
 
-/* Gallery becomes one column */
-.gallery{
-grid-template-columns:1fr;
+/* Dashboard and portal cards */
+
+.dark-mode .dashboard-card,
+.dark-mode .portal-card {
+    border-top-color: #8b1e2d;
 }
 
-/* Smaller content sections */
-.about,.welcome,.page{
-width:92%;
-padding:22px;
+/* Tables */
+
+.dark-mode th {
+    background: #333;
+    color: white;
 }
 
-/* Dashboard cards become one column */
-.dashboard-cards{
-grid-template-columns:1fr;
+.dark-mode td {
+    color: white;
+    border-color: #555;
 }
 
-/* Profile becomes vertical */
-.profile-box{
-flex-direction:column;
-text-align:center;
+.dark-mode tr:nth-child(even) {
+    background: #252525;
 }
 
-/* Portal becomes vertical */
-.portal-layout{
-flex-direction:column;
+/* Forms and input fields */
+
+.dark-mode input,
+.dark-mode textarea,
+.dark-mode select {
+    background: #333;
+    color: white;
+    border: 1px solid #777;
 }
 
-.sidebar{
-width:100%;
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+    color: #ccc;
 }
 
-.portal-cards{
-grid-template-columns:1fr;
+/* Result summary */
+
+.dark-mode .result-summary {
+    background: #333;
+    color: white;
 }
 
-.portal-content{
-grid-template-columns:1fr;
+.dark-mode .result-summary h2,
+.dark-mode .result-summary p {
+    color: white;
 }
 
+/* Portal table heading */
+
+.dark-mode .portal-section th {
+    background: #333;
+    color: white;
+}
+
+/* Links */
+
+.dark-mode a {
+    color: #f5a6c8;
+}
+
+.dark-mode nav a,
+.dark-mode .sidebar a,
+.dark-mode .button,
+.dark-mode .login-button,
+.dark-mode .portal-card a,
+.dark-mode .dashboard-card a {
+    color: white;
+}
+
+/* Buttons */
+
+.dark-mode .button,
+.dark-mode .login-button,
+.dark-mode .portal-card a,
+.dark-mode .dashboard-card a {
+    background: #8b1e2d;
+}
+
+/* Dark Mode Button */
+
+#darkModeBtn {
+    cursor: pointer;
+    padding: 8px 14px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background: transparent;
+    color: white;
+    font-weight: bold;
+}
+
+#darkModeBtn:hover {
+    background: white;
+    color: #7b4b3a;
+}
+/* Current Date and Time */
+
+#currentDateTime {
+    background-color: #fffdf9;
+    color: #7b4b3a;
+    padding: 12px 20px;
+    margin: 15px auto;
+    width: fit-content;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Dark Mode */
+.dark-mode #currentDateTime {
+    background-color: #252525;
+    color: white;
+}
+#infoBtn {
+    background-color: #7b4b3a;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#infoBtn:hover {
+    background-color: #C19A6B;
+}
+/* ===== FIX STUDENT DASHBOARD LAYOUT ===== */
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    align-items: stretch;
+}
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.dashboard-top {
+    margin-bottom: 25px;
+}
+
+.dashboard-cards {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.dashboard-sections {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.dashboard-sections .portal-section {
+    margin-top: 30px;
+}
+
+/* Responsive Dashboard */
+
+@media (max-width: 768px) {
+
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .dashboard-main {
+        padding: 20px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-sections {
+        grid-template-columns: 1fr;
+    }
+}
+/* ===== STUDENT MARKS CALCULATOR ===== */
+
+#marksForm {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+#marksForm label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#marksForm input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#marksForm button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #a94458;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#marksForm button:hover {
+    background: #873447;
+}
+
+#marksResult {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff0f3;
+    border-radius: 12px;
+    text-align: center;
+    color: #873447;
 }

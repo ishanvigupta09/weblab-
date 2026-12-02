@@ -292,3 +292,135 @@ if (clearCartButton) {
 }
 // Show saved items when the page opens
 renderCart();
+// ========================================
+// 9. WISHLIST
+// ========================================
+
+let wishlist = [];
+
+try {
+    const savedWishlist = JSON.parse(
+        localStorage.getItem("shopease-wishlist") || "[]"
+    );
+
+    if (Array.isArray(savedWishlist)) {
+        wishlist = savedWishlist;
+    }
+} catch (error) {
+    wishlist = [];
+}
+
+// Save wishlist
+function saveWishlist() {
+    localStorage.setItem(
+        "shopease-wishlist",
+        JSON.stringify(wishlist)
+    );
+}
+
+// Update wishlist count
+function updateWishlistCount() {
+    const count = document.getElementById("wishlistCount");
+
+    if (count) {
+        count.textContent = wishlist.length;
+    }
+}
+
+// Display wishlist items
+function renderWishlist() {
+    const wishlistItems = document.getElementById("wishlistItems");
+
+    if (!wishlistItems) return;
+
+    wishlistItems.innerHTML = "";
+
+    if (wishlist.length === 0) {
+        wishlistItems.innerHTML =
+            "<p>Your wishlist is empty. ♡</p>";
+        updateWishlistCount();
+        return;
+    }
+
+    wishlist.forEach(function (item, index) {
+        const row = document.createElement("div");
+        row.className = "cart-item";
+
+        const name = document.createElement("span");
+        name.textContent = item.name;
+
+        const price = document.createElement("span");
+        price.textContent =
+            "₹" + Number(item.price).toLocaleString("en-IN");
+
+        const removeButton = document.createElement("button");
+        removeButton.type = "button";
+        removeButton.className = "btn btn-outline";
+        removeButton.textContent = "Remove";
+
+        removeButton.addEventListener("click", function () {
+            wishlist.splice(index, 1);
+            saveWishlist();
+            renderWishlist();
+        });
+
+        row.append(name, price, removeButton);
+        wishlistItems.appendChild(row);
+    });
+
+    updateWishlistCount();
+}
+
+// Wishlist buttons
+document.querySelectorAll(".wishlist-btn").forEach(function (button) {
+    const name = button.dataset.name;
+    const price = Number(button.dataset.price);
+
+    if (wishlist.some(item => item.name === name)) {
+        button.textContent = "♥ Added";
+    }
+
+    button.addEventListener("click", function () {
+        const existingIndex = wishlist.findIndex(
+            item => item.name === name
+        );
+
+        if (existingIndex !== -1) {
+            wishlist.splice(existingIndex, 1);
+            button.textContent = "♡ Wishlist";
+            showNotification(name + " removed from wishlist.");
+        } else {
+            wishlist.push({
+                name: name,
+                price: price
+            });
+            button.textContent = "♥ Added";
+            showNotification(name + " added to wishlist! ♡");
+        }
+
+        saveWishlist();
+        renderWishlist();
+    });
+});
+
+// Clear wishlist
+const clearWishlistButton =
+    document.getElementById("clearWishlist");
+
+if (clearWishlistButton) {
+    clearWishlistButton.addEventListener("click", function () {
+        wishlist = [];
+        saveWishlist();
+
+        document.querySelectorAll(".wishlist-btn").forEach(function (button) {
+            button.textContent = "♡ Wishlist";
+        });
+
+        renderWishlist();
+        showNotification("Your wishlist has been cleared ♡");
+    });
+}
+
+// Load wishlist on page opening
+updateWishlistCount();
+renderWishlist();

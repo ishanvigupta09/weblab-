@@ -10,7 +10,7 @@
 <nav>
 <h2>GCET Jammu</h2>
 <div>
-<a href="index.html">Home</a>
+<a href="index3.html">Home</a>
 <a href="faculty.html">Faculty</a>
 <a href="students.html">Students</a>
 <a href="gallery.html">Photo Gallery</a>
@@ -22,7 +22,11 @@
 
 <h1>Our Faculty</h1>
 
-<div class="faculty-grid">
+<!-- Faculty Search -->
+<input type="text" id="facultySearch"
+placeholder="Search faculty by name or department...">
+
+<div class="faculty-grid" id="facultyGrid">
 
 <div class="card">
 <img src="https://gcetj.ac.in/facultyphoto/bhawna.jpg" alt="Faculty">
@@ -41,7 +45,7 @@
 <div class="card">
 <img src="https://gcetj.ac.in/facultyphoto/simmi.jpg" alt="Faculty">
 <h2>Dr. Simmi Dutta</h2>
-<p> Professor</p>
+<p>Professor</p>
 <p>Computer Science Department</p>
 </div>
 
@@ -61,11 +65,17 @@
 
 </div>
 
+<p id="noFaculty" style="display:none;">
+No faculty member found!
+</p>
+
 </section>
 
 <footer>
 <p>GCET Jammu | Faculty Section</p>
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>

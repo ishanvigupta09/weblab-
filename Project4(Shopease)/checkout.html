@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | ShopEase ♡</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Checkout page layout */
+        .checkout-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .checkout-title {
+            text-align: center;
+            color: var(--pink-dark, #b65f7b);
+            margin-bottom: 30px;
+        }
+
+        .checkout-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .checkout-card {
+            padding: 25px;
+            border-radius: 18px;
+            background: var(--pink-light, #fff0f5);
+            border: 1px solid var(--pink, #f3c5d5);
+        }
+
+        .checkout-card h2 {
+            margin-top: 0;
+        }
+
+        .checkout-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 1px solid #e6b9c9;
+        }
+
+        .checkout-total {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .checkout-form label {
+            display: block;
+            margin: 15px 0 6px;
+            font-weight: 600;
+        }
+
+        .checkout-form input,
+        .checkout-form textarea,
+        .checkout-form select {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            border: 1px solid #d9a6b9;
+            border-radius: 10px;
+            font: inherit;
+        }
+
+        .checkout-form textarea {
+            min-height: 90px;
+            resize: vertical;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            margin-top: 20px;
+            padding: 14px;
+            border: none;
+            border-radius: 25px;
+            background: #c66f8c;
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .checkout-btn:hover {
+            background: #a94f70;
+        }
+
+        .checkout-message {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 12px;
+            background: #fce4ec;
+            color: #74334d;
+            text-align: center;
+        }
+
+        .checkout-message[hidden] {
+            display: none;
+        }
+
+        @media (max-width: 700px) {
+            .checkout-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .checkout-container {
+                margin: 20px auto;
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Website navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">ShopEase ♡</a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <button
+                id="darkModeToggle"
+                class="theme-toggle"
+                type="button"
+                aria-label="Switch to dark mode">
+                🌙
+            </button>
+        </nav>
+    </header>
+
+    <main class="checkout-container">
+
+        <h1 class="checkout-title">Your Checkout ♡</h1>
+
+        <div class="checkout-grid">
+
+            <!-- Order summary -->
+            <section class="checkout-card">
+                <h2>Order Summary 🎀</h2>
+
+                <div id="checkoutItems">
+                    Loading your cart...
+                </div>
+
+                <p class="checkout-total">
+                    Total: <span id="checkoutTotal">₹0</span>
+                </p>
+
+                <a href="products.html">← Continue Shopping</a>
+            </section>
+
+            <!-- Customer details -->
+            <section class="checkout-card">
+                <h2>Delivery Details</h2>
+
+                <form id="checkoutForm" class="checkout-form">
+
+                    <label for="customerName">Full Name</label>
+                    <input
+                        type="text"
+                        id="customerName"
+                        name="customerName"
+                        required
+                        autocomplete="name">
+
+                    <label for="customerEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="customerEmail"
+                        name="customerEmail"
+                        required
+                        autocomplete="email">
+
+                    <label for="customerPhone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        name="customerPhone"
+                        required
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        minlength="10"
+                        inputmode="numeric"
+                        placeholder="10-digit mobile number">
+
+                    <label for="customerAddress">Delivery Address</label>
+                    <textarea
+                        id="customerAddress"
+                        name="customerAddress"
+                        required
+                        autocomplete="street-address"></textarea>
+
+                    <label for="paymentMethod">Payment Method</label>
+                    <select id="paymentMethod" name="paymentMethod" required>
+                        <option value="Cash on Delivery">
+                            Cash on Delivery (Demo)
+                        </option>
+                    </select>
+
+                    <button
+                        type="submit"
+                        id="placeOrderButton"
+                        class="checkout-btn">
+                        Place Demo Order ♡
+                    </button>
+
+                </form>
+
+                <!-- Order confirmation -->
+                <div
+                    id="orderMessage"
+                    class="checkout-message"
+                    role="status"
+                    aria-live="polite"
+                    hidden>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 ShopEase Coquette Girl Edition ♡</p>
+    </footer>
+
+    <!-- Keep the existing JavaScript for dark mode and cart features -->
+    <script src="script.js"></script>
+
+    <script>
+        // Read the same cart used by products.html
+        let checkoutCart = [];
+
+        try {
+            const savedCart = JSON.parse(
+                localStorage.getItem("shopease-cart") || "[]"
+            );
+
+            if (Array.isArray(savedCart)) {
+                checkoutCart = savedCart.filter(item =>
+                    item &&
+                    typeof item.name === "string" &&
+                    Number.isFinite(Number(item.price)) &&
+                    Number.isFinite(Number(item.quantity)) &&
+                    Number(item.price) >= 0 &&
+                    Number(item.quantity) > 0
+                ).map(item => ({
+                    name: item.name,
+                    price: Number(item.price),
+                    quantity: Math.floor(Number(item.quantity))
+                }));
+            }
+        } catch (error) {
+            checkoutCart = [];
+        }
+
+        const checkoutItems =
+            document.getElementById("checkoutItems");
+
+        const checkoutTotal =
+            document.getElementById("checkoutTotal");
+
+        const checkoutForm =
+            document.getElementById("checkoutForm");
+
+        const orderMessage =
+            document.getElementById("orderMessage");
+
+        const placeOrderButton =
+            document.getElementById("placeOrderButton");
+
+        // Calculate the total price
+        function getCheckoutTotal() {
+            return checkoutCart.reduce(
+                (total, item) =>
+                    total + item.price * item.quantity,
+                0
+            );
+        }
+
+        // Display products and prices
+        function displayCheckoutCart() {
+            checkoutItems.innerHTML = "";
+
+            if (checkoutCart.length === 0) {
+                checkoutItems.textContent =
+                    "Your cart is empty. Please add products first.";
+
+                checkoutTotal.textContent = "₹0";
+                placeOrderButton.disabled = true;
+                placeOrderButton.textContent = "Your Cart Is Empty";
+                return;
+            }
+
+            placeOrderButton.disabled = false;
+            placeOrderButton.textContent = "Place Demo Order ♡";
+
+            checkoutCart.forEach(item => {
+                const row = document.createElement("div");
+                row.className = "checkout-row";
+
+                const name = document.createElement("span");
+                name.textContent =
+                    item.name + " × " + item.quantity;
+
+                const price = document.createElement("span");
+                price.textContent =
+                    "₹" + (
+                        item.price * item.quantity
+                    ).toLocaleString("en-IN");
+
+                row.append(name, price);
+                checkoutItems.appendChild(row);
+            });
+
+            checkoutTotal.textContent =
+                "₹" + getCheckoutTotal().toLocaleString("en-IN");
+        }
+
+        displayCheckoutCart();
+
+        // Place a demo order
+        checkoutForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            if (checkoutCart.length === 0) {
+                alert("Your cart is empty. Please add a product first.");
+                return;
+            }
+
+            if (!checkoutForm.checkValidity()) {
+                checkoutForm.reportValidity();
+                return;
+            }
+
+            const customerName =
+                document.getElementById("customerName").value.trim();
+
+            const orderTotal = getCheckoutTotal();
+
+            // Create a simple demo order reference
+            const orderNumber =
+                "SE" + Date.now().toString().slice(-8);
+
+            // Show confirmation before clearing the cart
+            orderMessage.textContent =
+                "Thank you, " + customerName +
+                "! ♡ Your demo order " + orderNumber +
+                " has been placed successfully. Total: ₹" +
+                orderTotal.toLocaleString("en-IN") +
+                ". No real payment has been made.";
+
+            orderMessage.hidden = false;
+
+            // Clear the saved cart after the demo order
+            localStorage.setItem("shopease-cart", "[]");
+
+            checkoutCart = [];
+            displayCheckoutCart();
+
+            // Prevent accidental duplicate submissions
+            checkoutForm.reset();
+            checkoutForm.querySelectorAll("input, textarea, select, button")
+                .forEach(element => {
+                    element.disabled = true;
+                });
+
+            placeOrderButton.textContent = "Order Placed ♡";
+        });
+    </script>
+
+</body>
+</html>
