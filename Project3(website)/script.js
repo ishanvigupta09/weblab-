@@ -144,50 +144,54 @@ if (infoBtn && collegeInfo) {
         }
     }
     // Admission Form Validation
-    const admissionForm = document.getElementById("admissionForm");
+   // Admission Form Validation
+const admissionForm = document.getElementById("admissionForm");
 
-    if (admissionForm) {
-        admissionForm.addEventListener("submit", function (event) {
+if (admissionForm) {
+    admissionForm.addEventListener("submit", function (event) {
+
+        const name = document.getElementById("studentName").value.trim();
+        const roll = document.getElementById("rollNumber").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const dob = document.getElementById("dob").value;
+        const phone = document.getElementById("phone").value.trim();
+        const course = document.getElementById("course").value;
+        const address = document.getElementById("address").value.trim();
+        const gender = document.querySelector('input[name="gender"]:checked');
+
+        if (!name || !roll || !email || !dob || !phone || !course || !address) {
             event.preventDefault();
+            alert("Please fill all required fields!");
+            return;
+        }
 
-            const name = document.getElementById("studentName").value.trim();
-            const email = document.getElementById("email").value.trim();
-            const dob = document.getElementById("dob").value;
-            const phone = document.getElementById("phone").value.trim();
-            const course = document.getElementById("course").value;
-            const address = document.getElementById("address").value.trim();
-            const gender = document.querySelector('input[name="gender"]:checked');
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            event.preventDefault();
+            alert("Please enter a valid email address!");
+            return;
+        }
 
-            if (!name || !email || !dob || !phone || !course || !address) {
-                alert("Please fill all required fields!");
-                return;
-            }
+        if (!/^[0-9]{10}$/.test(phone)) {
+            event.preventDefault();
+            alert("Please enter a valid 10-digit mobile number!");
+            return;
+        }
 
-            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-                alert("Please enter a valid email address!");
-                return;
-            }
+        if (!gender) {
+            event.preventDefault();
+            alert("Please select your gender!");
+            return;
+        }
 
-            if (!/^[0-9]{10}$/.test(phone)) {
-                alert("Please enter a valid 10-digit mobile number!");
-                return;
-            }
+        if (new Date(dob) >= new Date()) {
+            event.preventDefault();
+            alert("Please enter a valid date of birth!");
+            return;
+        }
 
-            if (!gender) {
-                alert("Please select your gender!");
-                return;
-            }
-
-            if (new Date(dob) >= new Date()) {
-                alert("Please enter a valid date of birth!");
-                return;
-            }
-
-            alert("Congratulations! Your admission form has been submitted successfully!");
-            admissionForm.reset();
-        });
-    }
-
+        // Valid form data is automatically submitted to PHP.
+    });
+}
     // Course Search
     const courseSearch = document.getElementById("courseSearch");
     const courseTable = document.getElementById("courseTable");
